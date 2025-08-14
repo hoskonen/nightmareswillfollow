@@ -1,0 +1,99 @@
+<Table>
+<!-- For Perk -->
+<Row><Cell>perk_nightmares_name</Cell><Cell>Nightmares</Cell><Cell>Nightmares</Cell></Row>
+<Row><Cell>perk_nightmares_lore_desc</Cell><Cell>What haunts the soul will, in time, show in the flesh. You are not the man you were before.</Cell><Cell>What haunts the soul will, in time, show in the flesh. You are not the man you were before.</Cell></Row>
+<Row><Cell>perk_nightmares_desc</Cell><Cell>Your troubled sleep leaves you drained, unfocused, and ill at ease — both in body and in mind.</Cell><Cell>Your troubled sleep leaves you drained, unfocused, and ill at ease — both in body and in mind.</Cell></Row>
+
+<!-- Buff Nightmare:  What the War Left - Mild -->
+<Row><Cell>buff_nightmares_mild</Cell><Cell>What the war left</Cell><Cell>What the War Left</Cell></Row>
+<Row><Cell>buff_nightmares_mild_desc</Cell><Cell>War took more than your strength. Some nights, it brings back the faces you can't forget. You rise stiff and dulled, as if burdened by mail you no longer wear.</Cell><Cell>War took more than your strength. Some nights, it brings back the faces you can't forget. You rise stiff and dulled, as if burdened by mail you no longer wear.</Cell></Row>
+
+<!-- Buff Nightmare:  Burden of battle - Moderate -->
+<Row><Cell>buff_nightmares_moderate</Cell><Cell>Burden of battle</Cell><Cell>Burden of battle</Cell></Row>
+<Row><Cell>buff_nightmares_moderate_desc</Cell><Cell>The gore and stench of the war intrude into your dreams, the faces of the fallen deny your rest as their last revenge. Your breath is shallow, your step unsteady — as though the dream had beaten the life from your limbs with mace and flame.</Cell><Cell>The gore and stench of the war intrude into your dreams, the faces of the fallen deny your rest as their last revenge. Your breath is shallow, your step unsteady — as though the dream had beaten the life from your limbs with mace and flame.</Cell></Row>
+
+<!-- Buff Nightmare:  Slain in a horrific and tormented way - Severe -->
+<Row><Cell>buff_nightmares_severe</Cell><Cell>Slain in a horrific and tormented way</Cell><Cell>Slain in a horrific and tormented way</Cell></Row>
+<Row><Cell>buff_nightmares_severe_desc</Cell><Cell>You dream that you were slain in the battlefield as you experrience your death over and over again, falling to frightening emptiness. You wake broken, like a soldier left for carrion — blood cold, sinew slack, and soul still shackled to the field of death.</Cell><Cell>You dream that you were slain in the battlefield as you experrience your death over and over again, falling to frightening emptiness. You wake broken, like a soldier left for carrion — blood cold, sinew slack, and soul still shackled to the field of death.</Cell></Row>
+
+<!-- Buff Nightmare Storm: Wrath Without Rain - Mild -->
+<Row><Cell>buff_nightmares_storm_mild</Cell><Cell>Wrath Without Rain</Cell><Cell>Wrath Without Rain</Cell></Row>
+<Row><Cell>buff_nightmares_storm_mild_desc</Cell><Cell>You dreamed of Skalitz a flame, of thunder without rain, and Cumans without mercy. The heavens offered no salvation. You wake short of breath, your thoughts scattered, your words slow to return.</Cell><Cell>You dreamed of Skalitz a flame, of thunder without rain, and Cumans without mercy. The heavens offered no salvation. You wake short of breath, your thoughts scattered, your words slow to return.</Cell></Row>
+
+<!-- Buff Nightmare Storm: Thunder on the Road to Skalitz - Moderate -->
+<Row><Cell>buff_nightmares_storm_moderate</Cell><Cell>Thunder on the Road to Skalitz</Cell><Cell>Thunder on the Road to Skalitz</Cell></Row>
+<Row><Cell>buff_nightmares_storm_moderate_desc</Cell><Cell>You walked that road again. The sky howled behind you, the rain blurred the path, and you never reached home. You feel unsteady, as if chased through the dark by a sound that never stopped — voice weak, heart racing, sword-hand unsure.</Cell><Cell>You walked that road again. The sky howled behind you, the rain blurred the path, and you never reached home. You feel unsteady, as if chased through the dark by a sound that never stopped — voice weak, heart racing, sword-hand unsure.</Cell></Row>
+
+<!-- Buff Nightmare Storm: Ash and Thunder - Severe -->
+<Row><Cell>buff_nightmares_storm_severe</Cell><Cell>Ash and Thunder</Cell><Cell>Ash and Thunder</Cell></Row>
+<Row><Cell>buff_nightmares_storm_severe_desc</Cell><Cell>You dreamed of fire chasing you through rain-soaked fields. No one called your name. You ran until you fell, but never woke. You wake hollow and breathless, your tongue clumsy, your grip faltering — the storm still screams behind your eyes, though the world is quiet.</Cell><Cell>You dreamed of fire chasing you through rain-soaked fields. No one called your name. You ran until you fell, but never woke. You wake hollow and breathless, your tongue clumsy, your grip faltering — the storm still screams behind your eyes, though the world is quiet.</Cell></Row>
+
+<!-- Buff Nightmare Atonement: Fear Of Atonement - Mild -->
+<Row><Cell>buff_nightmares_fearofatonement_mild</Cell><Cell>Fear of atonement</Cell><Cell>Fear of atonement</Cell></Row>
+<Row><Cell>buff_nightmares_fearofatonement_mild_desc</Cell><Cell>Your crimes agains humanity and God's law haunt your dreams with imagery of eternal damnation. You rise sluggish, as if weighed by unseen sins — slow to move, and loud with every step.</Cell><Cell>Your crimes agains humanity and God's law haunt your dreams with imagery of etenal damnation. You rise sluggish, as if weighed by unseen sins — slow to move, and loud with every step.</Cell></Row>
+
+<!-- Buff Nightmare Atonement: Fear Of Atonement - Moderate -->
+<Row><Cell>buff_nightmares_fearofatonement_moderate</Cell><Cell>Entering Purgatory</Cell><Cell>Entering Purgatory</Cell></Row>
+<Row><Cell>buff_nightmares_fearofatonement_moderate_desc</Cell><Cell>You experience the tormenting wait of judgement in the purgatory, all your unjust deeds flooding your dreams. Your body feels condemned — breath shallow, legs leaden, and the sound of your footfalls betrays your every move.</Cell><Cell>You experience the tormenting wait of judgement in the purgatory, all your unjust deeds flooding your dreams. Your body feels condemned — breath shallow, legs leaden, and the sound of your footfalls betrays your every move.</Cell></Row>
+
+<!-- Buff Nightmare Atonement: Fear Of Atonement - Severe -->
+<Row><Cell>buff_nightmares_fearofatonement_severe</Cell><Cell>Gates Of Hell</Cell><Cell>Gates Of Hell</Cell></Row>
+<Row><Cell>buff_nightmares_fearofatonement_severe_desc</Cell><Cell>You have reached the gates of Hell, staring in the eyes of the Devil himself as the demons torment you for eternity. You wake as if cast from Hell's gates — breath scorched, stride broken, and the weight of judgment echoing with every step you take.</Cell><Cell>You have reached the gates of Hell, staring in the eyes of the Devil himself as the demons torment you for eternity. You wake as if cast from Hell's gates — breath scorched, stride broken, and the weight of judgment echoing with every step you take.</Cell></Row>
+
+<!-- Common Debuff: Wetness - Mild -->
+<Row><Cell>buff_wetness_mild</Cell><Cell>Drizzle</Cell><Cell>Drizzle</Cell></Row>
+<Row><Cell>buff_wetness_mild_desc</Cell><Cell>The drizzle soaked in during the night. Now you feel the cold bite through every layer.</Cell><Cell>The drizzle soaked in during the night. Now you feel the cold bite through every layer.</Cell></Row>
+
+<!-- Common Debuff: Wetness - Moderate -->
+<Row><Cell>buff_wetness_moderate</Cell><Cell>Soaked</Cell><Cell>Soaked</Cell></Row>
+<Row><Cell>buff_wetness_moderate_desc</Cell><Cell>You were caught in steady rain through the night. Your garments cling to your skin, and warmth is hard to find.</Cell><Cell>You were caught in steady rain through the night. Your garments cling to your skin, and warmth is hard to find.</Cell></Row>
+
+<!-- Common Debuff: Wetness - Severe -->
+<Row><Cell>buff_wetness_severe</Cell><Cell>Drenched and Shivering</Cell><Cell>Drenched and Shivering</Cell></Row>
+<Row><Cell>buff_wetness_severe_desc</Cell><Cell>A night spent beneath the dripping sky or in damp shelter has left you soaked to the bone. Your body aches and your spirit wanes.</Cell><Cell>A night spent beneath the dripping sky or in damp shelter has left you soaked to the bone. Your body aches and your spirit wanes.</Cell></Row>
+
+<!-- Common Debuff: Fear -->
+<Row><Cell>buff_fear</Cell><Cell>Night's Grip</Cell><Cell>Night's Grip</Cell></Row>
+<Row><Cell>buff_fear_desc</Cell><Cell>Even in daylight, something clenches your gut. You're not safe. You never were.</Cell><Cell>Even in daylight, something clenches your gut. You're not safe. You never were.</Cell></Row>
+
+<!-- Common Debuff: Goodnight's Sleep -->
+<Row><Cell>buff_goodnightssleep</Cell><Cell>Goodnight's Sleep</Cell><Cell>Goodnight's Sleep</Cell></Row>
+<Row><Cell>buff_goodnightssleep_desc</Cell><Cell>You woke rested and untroubled. The world seems a little brighter today. Your limbs are strong, your breath steady, and your spirit light — as though the Lord himself watched over your slumber.</Cell><Cell>You woke rested and untroubled. The world seems a little brighter today. Your limbs are strong, your breath steady, and your spirit light — as though the Lord himself watched over your slumber.</Cell></Row>
+
+<!-- Common Debuff: Pavlena's Blessing -->
+<Row><Cell>buff_pavlenasblessing</Cell><Cell>Pavlena's Blessing</Cell><Cell>Pavlena's Blessing</Cell></Row>
+<Row><Cell>buff_pavlenasblessing_desc</Cell><Cell>You dreamed of Pavlena last night — not the herbs, nor her timid voice, but the moment her life rested in your hands. Whether by courage or mercy, you spared her from a cruel end. Dawn finds you lighter, as if the earth itself remembers your kindness.</Cell><Cell>You dreamed of Pavlena last night — not the herbs, nor her timid voice, but the moment her life rested in your hands. Whether by courage or mercy, you spared her from a cruel end. Dawn finds you lighter, as if the earth itself remembers your kindness.</Cell></Row>
+
+<!-- Sleep Protection Items: Sheepskin -->
+<Row><Cell>ui_in_skin_sheep</Cell><Cell>A sheepskin, that will take some time before it is processed into wool and then into cloth, but one day it will surely become a hood or a warm skirt — though you wouldn't mind lying on something this soft tonight.</Cell><Cell>A sheepskin. It'll take some time before it's processed into wool, then into broadcloth, but I'm sure it'll make a fine hat or skirt one day — though you wouldn't mind lying on something this soft tonight.</Cell></Row>
+
+<!-- Sleep Protection Items: Satin -->
+<Row><Cell>ui_in_loot_satin</Cell><Cell>Smooth fabric in satin weave. The nightmare of anyone who foots the bill for a wedding dress. You might not get married, but you'll lie in luxury all the same.</Cell><Cell>Smooth fabric in satin weave. The nightmare of anyone who foots the bill for a wedding dress. You might not get married, but you'll lie in luxury all the same.</Cell></Row>
+
+<!-- Sleep Protection Items: Ambrose Cross -->
+<Row><Cell>ui_in_poustevnik_woodenCrossAmbrozWidow</Cell><Cell>A small wooden cross carved by the old hermit Ambrose. Many claim it brings peace — even in restless nights.</Cell><Cell>A small wooden cross carved by the old hermit Ambrose. Many claim it brings peace — even in restless nights.</Cell></Row>
+
+<!-- Sleep Protection Items: Brocade -->
+<Row><Cell>ui_in_loot_brocade</Cell><Cell>You won't believe it, but brocade and broccoli share a Latin root. Why? No one really knows. Still, if there's nothing else, it makes for a halfway decent pillow.</Cell><Cell>You won't believe it, but brocade and broccoli share a Latin root. Why? No one really knows. Still, if there's nothing else, it makes for a halfway decent pillow.</Cell></Row>
+
+<!-- Sleep Protection Items: Linen -->
+<Row><Cell>ui_in_loot_cloth</Cell><Cell>Every blank canvas should be painted — or used to soften a bed of stone, if need be.</Cell><Cell>Every blank canvas should be painted — or used to soften a bed of stone, if need be.</Cell></Row>
+
+<!-- Sleep Protection Items: Turqoise Rosary -->
+<Row><Cell>ui_in_naTroskach_turqoiseRosary</Cell><Cell>A pretty turquoise rosary, strangely coveted by the folk at Trosky Castle. Perhaps it brings more than beauty — perhaps it silences the mind.</Cell><Cell>A pretty turquoise rosary, strangely coveted by the folk at Trosky Castle. Perhaps it brings more than beauty — perhaps it silences the mind.</Cell></Row>
+
+<!-- Sleep Protection Items: Jasper Beads -->
+<Row><Cell>ui_in_loot_necklace_jasperBeads</Cell><Cell>Beads the color of blood are said to calm the spirit and ease a troubled heart. Turning them between your fingers is a quiet ritual against unease.</Cell><Cell>Beads the color of blood are said to calm the spirit and ease a troubled heart. Turning them between your fingers is a quiet ritual against unease.</Cell></Row>
+
+<!-- Sleep Protection Items: Tin Cross -->
+<Row><Cell>ui_in_necklace_tin_cross</Cell><Cell>A simple cross of pewter. Modest, but fit for prayer — Pilgrims believe it guards the soul while the body rests.</Cell><Cell>A simple cross of pewter. Modest, but fit for prayer — Pilgrims believe it guards the soul while the body rests.</Cell></Row>
+
+<!-- Sleep Protection Items: Scapular Saint -->
+<Row><Cell>ui_in_necklace_scapular_saint</Cell><Cell>A tiny pendant, usually worn around the neck or wrapped around the wrist, is associated with praising of the Virgin Mary and other saints. Some say it brings rest to the devout.</Cell><Cell>A tiny pendant, usually worn around the neck or wrapped around the wrist, is associated with praising of the Virgin Mary and other saints. Some say it brings rest to the devout.</Cell></Row>
+
+<!-- Sleep Protection Items: Silver Cross Insignia -->
+<Row><Cell>ui_in_necklace_silver_cross_insignia</Cell><Cell>A decorated cross is made from silver, but one can certainly pray without precious ornaments. Its weight presses gently on the heart — as if in quiet prayer.</Cell><Cell>A decorated cross is made from silver, but one can certainly pray without precious ornaments. Its weight presses gently on the heart — as if in quiet prayer.</Cell></Row>
+
+<!-- Sleep Protection Items: Pavlena's Necklace -->
+<Row><Cell>ui_in_korenarkaZachrana_pavelnasNecklace</Cell><Cell>A simple pendant, made for Pavlena by her lover a long time ago. It carries the hush of prayer, the weight of gratitude, and a silence shared between two souls.</Cell><Cell>A simple pendant, made for Pavlena by her lover a long time ago. It carries the hush of prayer, the weight of gratitude, and a silence shared between two souls.</Cell></Row>
+</Table> 

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<database xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="barbora" xsi:noNamespaceSchemaLocation="../database.xsd">
+	<perks version="1">
+		<perk autolearnable="false" exclude_in_game_mode="1" icon_id="perk_nightmares" perk_id="0c6f179c-1a18-4c42-b2b4-6d5e61b18658" perk_name="hardcore_nightmares" perk_ui_desc="perk_nightmares_desc" perk_ui_lore_desc="perk_nightmares_lore_desc" perk_ui_name="perk_nightmares_name" visibility="2" />
+	</perks>
+</database>

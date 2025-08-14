@@ -1,0 +1,7 @@
+Data/*.pak
+Localization/*.pak
+.vscode
+.VSCodeCounter
+Data/Libs/UI/Textures/Icons/Buffs/*.dds
+Data/Libs/UI/Textures/Icons/Perks/*.dds
+Data/Libs/UI/Textures/Icons/Buffs/Backup

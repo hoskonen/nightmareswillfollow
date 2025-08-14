@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<database xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="barbora" xsi:noNamespaceSchemaLocation="../database.xsd">
+	<buffs version="1">
+	    <!-- Dummy Buff -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_dummy_desc" buff_exclusivity_id="1" buff_id="11111111-2222-4333-aaaa-deadbeef0001" buff_lifetime_id="0" buff_name="buff_nightmares_dummy" buff_params="" buff_ui_name="buff_nightmares_dummy" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="" icon_id="buff_nightmares_dummy" implementation="Scripted" is_persistent="true" slot_buff_ui_name="buff_nightmares_dummy" />
+
+		<!-- Default Nightmare: What The War Left Mild -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_mild_desc" buff_exclusivity_id="1" buff_id="478f33b9-c1e3-42d3-908a-e73e6d75e8c8" buff_lifetime_id="0" buff_name="buff_nightmares_mild" buff_params="strength-1,agility-1,vitality-1" buff_ui_name="buff_nightmares_mild" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="7200" icon_id="buff_nightmares_mild" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_mild" />
+
+		<!-- Default Nightmare: What The War Left Moderate -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_moderate_desc" buff_exclusivity_id="1" buff_id="fa8c3f14-0c2a-453c-ae7a-5d2b30fdcb92" buff_lifetime_id="0" buff_name="buff_nightmares_moderate" buff_params="strength-2,agility-2,vitality-2,srg*0.75" buff_ui_name="buff_nightmares_moderate" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="10800" icon_id="buff_nightmares_moderate" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_moderate" />
+
+		<!-- Default Nightmare: What The War Left Severe -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_severe_desc" buff_exclusivity_id="1" buff_id="f46a1e1a-e92a-4e52-a35a-52a3622cbb5e" buff_lifetime_id="0" buff_name="buff_nightmares_severe" buff_params="strength-3,agility-3,vitality-3,srg*0.5" buff_ui_name="buff_nightmares_severe" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="14400" icon_id="buff_nightmares_severe" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_severe" />
+
+		<!-- Storm Nightmare: Wrath Without Rain Mild -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_storm_mild_desc" buff_exclusivity_id="1" buff_id="8caa8c11-9f2e-4d5c-aaa7-f1cb2dc4e7a1" buff_lifetime_id="0" buff_name="buff_nightmares_storm_mild" buff_params="StaminaSprint*1.2,srg*0.9, exh*1.2" buff_ui_name="buff_nightmares_storm_mild" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="7200" icon_id="buff_nightmares_storm_mild" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_storm_mild" />
+
+		<!-- Storm Nightmare: Wrath Without Rain Moderate -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_storm_moderate_desc" buff_exclusivity_id="1" buff_id="84dd2d44-2f1b-4908-a589-d2133dd0dca7" buff_lifetime_id="0" buff_name="buff_nightmares_storm_moderate" buff_params="StaminaSprint*1.3,srg*0.75,exh*1.4" buff_ui_name="buff_nightmares_storm_moderate" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="10800" icon_id="buff_nightmares_storm_moderate" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_storm_moderate" />
+
+		<!-- Storm Nightmare: Wrath Without Rain Severe -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_storm_severe_desc" buff_exclusivity_id="1" buff_id="f6e7ff63-9dbb-4d41-90c8-16eea49182e5" buff_lifetime_id="0" buff_name="buff_nightmares_storm_severe" buff_params="StaminaSprint*1.5,srg*0.5,exh*1.6" buff_ui_name="buff_nightmares_storm_severe" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="14400" icon_id="buff_nightmares_storm_severe" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_storm_severe" />
+
+		<!-- Guilt Nightmare: Fear Of Atonement Mild -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_fearofatonement_mild_desc" buff_exclusivity_id="1" buff_id="f1b3aa40-8397-4e13-b53d-b2f1c51b44a7" buff_lifetime_id="0" buff_name="buff_nightmares_fearofatonement_mild" buff_params="charisma-2,speech-2,vitality-1,srg*0.75" buff_ui_name="buff_nightmares_fearofatonement_mild" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="10800" icon_id="buff_nightmares_fearofatonement_mild" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_fearofatonement_mild" />
+
+		<!-- Guilt Nightmare: Fear Of Atonement Moderate -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_fearofatonement_moderate_desc" buff_exclusivity_id="1" buff_id="8a2e3b9c-4f7b-4ad4-a908-2d1e0fc635cf" buff_lifetime_id="0" buff_name="buff_nightmares_fearofatonement_moderate" buff_params="charisma-2,speech-2,vitality-2,srg*0.65" buff_ui_name="buff_nightmares_fearofatonement_moderate" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="10800" icon_id="buff_nightmares_fearofatonement_moderate" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_fearofatonement_moderate" />
+
+		<!-- Guilt Nightmare: Fear Of Atonement Severe -->
+    	<buff buff_class_id="4" buff_desc="buff_nightmares_fearofatonement_severe_desc" buff_exclusivity_id="1" buff_id="5e1d9c36-b04e-438b-bb17-31fb53687455" buff_lifetime_id="0" buff_name="buff_nightmares_fearofatonement_severe" buff_params="charisma-3,speech-3,vitality-3,srg*0.5" buff_ui_name="buff_nightmares_fearofatonement_severe" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="14400" icon_id="buff_nightmares_fearofatonement_severe" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_nightmares_fearofatonement_severe" />		
+
+		<!-- Common Debuff: Wetness - Mild -->
+    	<buff buff_class_id="4" buff_desc="buff_wetness_mild_desc" buff_exclusivity_id="1" buff_id="12b8b9f1-8c92-4b29-b98b-56a1cd3f4f2e" buff_lifetime_id="0" buff_name="buff_wetness_mild" buff_params="exh*1.1,srg*0.9,noi*1.1" buff_ui_name="buff_wetness_mild" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="7200" icon_id="buff_wetness_mild" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_wetness_mild" />
+
+		<!-- Common Debuff: Wetness - Moderate -->
+    	<buff buff_class_id="4" buff_desc="buff_wetness_moderate_desc" buff_exclusivity_id="1" buff_id="3c5f7c42-2f1b-4700-8b58-d9c0b4ed329e" buff_lifetime_id="0" buff_name="buff_wetness_moderate" buff_params="exh*1.2,srg*0.7,Run-0.25,Walk-0.15,noi*1.2" buff_ui_name="buff_wetness_moderate" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="10800" icon_id="buff_wetness_moderate" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_wetness_moderate" />
+
+		<!-- Common Debuff: Wetness - Severe -->
+    	<buff buff_class_id="4" buff_desc="buff_wetness_severe_desc" buff_exclusivity_id="1" buff_id="77e4e92d-1580-4b21-a8f1-473f313e8f13" buff_lifetime_id="0" buff_name="buff_wetness_severe" buff_params="exh*1.3,srg*0.5,Run-0.3,Walk-0.2,noi*1.3" buff_ui_name="buff_wetness_severe" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="14400" icon_id="buff_wetness_severe" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_wetness_severe" />
+
+		<!-- Common Debuff: Fear -->
+    	<buff buff_class_id="4" buff_desc="buff_fear_desc" buff_exclusivity_id="1" buff_id="bbf239a1-4628-4b7f-9c0e-01f11baf9e73" buff_lifetime_id="0" buff_name="buff_fear" buff_params="charisma-2,speech-2,hearing+3,xpm*0.2,weapon_sword*0.7,heavy_weapons*0.7,weapon_large*0.7,weapon_unarmed*0.7,marksmanship*0.7" buff_ui_name="buff_fear" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="14400" icon_id="buff_fear" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_fear" />
+
+		<!-- Common Debuff: Goodnight's Sleep -->
+    	<buff buff_class_id="4" buff_desc="buff_goodnightssleep_desc" buff_exclusivity_id="1" buff_id="7e6c8f4a-2d4f-4e38-8e96-b1098451a2fb" buff_lifetime_id="0" buff_name="buff_goodnightssleep" buff_params="charisma+2,srg*1.2,vitality+2,StaminaSprint*0.7,strength+2" buff_ui_name="buff_goodnightssleep" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="14400" icon_id="buff_goodnightssleep" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_goodnightssleep" />
+
+		<!-- Common Debuff: Pavlena's Blessing -->
+    	<buff buff_class_id="4" buff_desc="buff_pavlenasblessing_desc" buff_exclusivity_id="1" buff_id="d42fc2aa-49d0-4cc2-841f-caf9d67e0a43" buff_lifetime_id="0" buff_name="buff_pavlenasblessing" buff_params="alchemy+2,noi-2,survival+2" buff_ui_name="buff_pavlenasblessing" buff_ui_type_id="4" buff_ui_visibility_id="3" duration="28800" icon_id="buff_pavlenasblessing" implementation="Cpp:WorldTimeTimed" is_persistent="true" slot_buff_ui_name="buff_pavlenasblessing" />
+	</buffs>
+</database>

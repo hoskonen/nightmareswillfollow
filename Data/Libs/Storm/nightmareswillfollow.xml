@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE storm SYSTEM "../storm.dtd">
+<storm>
+    <rules>
+        <rule name="player_henry_nightmareswillfollow">
+            <selectors>
+                <hasName name="player_henry"/>
+            </selectors>
+            <operations>
+                <addPerk name="hardcore_nightmares" />
+            </operations>
+        </rule>
+    </rules>
+</storm>

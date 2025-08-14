@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<database xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="barbora" xsi:noNamespaceSchemaLocation="../database.xsd">
+	<perk_buffs version="1">
+		<!-- Connect dummy buff to Nightmares -->
+		<perk_buff
+			buff_id="11111111-2222-4333-aaaa-deadbeef0001"
+			perk_id="0c6f179c-1a18-4c42-b2b4-6d5e61b18658"
+		/>
+	</perk_buffs>
+</database>
